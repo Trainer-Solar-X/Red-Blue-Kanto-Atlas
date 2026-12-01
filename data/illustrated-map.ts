@@ -1,0 +1,28 @@
+// Approximate positions, measured against the supplied 735 × 491 artwork.
+export const illustratedMap = {
+  src: '/assets/maps/red-blue-illustration-map.webp',
+  width: 735,
+  height: 491,
+  points: {
+    'indigo-plateau': [59, 40],
+    'pewter-city': [164, 107],
+    'viridian-forest': [156, 186],
+    'viridian-city': [169, 250],
+    'route-1': [168, 294],
+    'pallet-town': [173, 341],
+    'cinnabar-island': [168, 461],
+    'mt-moon': [313, 91],
+    'cerulean-city': [489, 88],
+    'route-25': [557, 21],
+    'rock-tunnel': [609, 105],
+    'celadon-city': [349, 180],
+    'route-17': [271, 315],
+    'saffron-city': [494, 174],
+    'lavender-town': [615, 196],
+    'vermilion-city': [486, 269],
+    'ss-anne': [493, 316],
+    'safari-zone': [416, 369],
+    'fuchsia-city': [424, 417],
+    'seafoam-islands': [315, 475],
+  },
+} as const;

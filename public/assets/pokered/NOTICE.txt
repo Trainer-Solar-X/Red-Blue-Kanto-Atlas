@@ -1,0 +1,13 @@
+Pokémon Red and Blue game graphics
+Pixel artwork from the original international Pokémon Red and Blue games.
+Original Pokémon, character, and game graphics belong to their respective
+rights holders, including Nintendo, Creatures Inc., and GAME FREAK inc.
+
+Source: pret/pokered, https://github.com/pret/pokered/tree/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7
+Pinned revision: 1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7
+Thanks to the pret/pokered contributors for documenting and preserving the
+original graphics, palettes, and map data. The pinned checkout contains no
+standalone LICENSE or NOTICE file. The game artwork carries its original rights.
+
+Kanto Atlas is an unofficial fan project. The companion application records
+source paths and transformations in data/pokered-assets.generated.json.

@@ -1,0 +1,1800 @@
+{
+  "sourceCommit": "1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7",
+  "trainers": {
+    "brock": {
+      "src": "/assets/pokered/trainers/brock.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/trainers/brock.png"
+      ],
+      "conversion": "Unmodified grayscale trainer portrait PNG"
+    },
+    "misty": {
+      "src": "/assets/pokered/trainers/misty.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/trainers/misty.png"
+      ],
+      "conversion": "Unmodified grayscale trainer portrait PNG"
+    },
+    "lt-surge": {
+      "src": "/assets/pokered/trainers/lt.surge.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/trainers/lt.surge.png"
+      ],
+      "conversion": "Unmodified grayscale trainer portrait PNG"
+    },
+    "erika": {
+      "src": "/assets/pokered/trainers/erika.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/trainers/erika.png"
+      ],
+      "conversion": "Unmodified grayscale trainer portrait PNG"
+    },
+    "koga": {
+      "src": "/assets/pokered/trainers/koga.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/trainers/koga.png"
+      ],
+      "conversion": "Unmodified grayscale trainer portrait PNG"
+    },
+    "sabrina": {
+      "src": "/assets/pokered/trainers/sabrina.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/trainers/sabrina.png"
+      ],
+      "conversion": "Unmodified grayscale trainer portrait PNG"
+    },
+    "blaine": {
+      "src": "/assets/pokered/trainers/blaine.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/trainers/blaine.png"
+      ],
+      "conversion": "Unmodified grayscale trainer portrait PNG"
+    },
+    "giovanni": {
+      "src": "/assets/pokered/trainers/giovanni.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/trainers/giovanni.png"
+      ],
+      "conversion": "Unmodified grayscale trainer portrait PNG"
+    }
+  },
+  "badges": {
+    "boulder": {
+      "src": "/assets/pokered/badges/boulder.png",
+      "width": 16,
+      "height": 16,
+      "sourcePaths": [
+        "gfx/trainer_card/badges.png"
+      ],
+      "conversion": "Original 16×16 grayscale badge at source rows 16–31"
+    },
+    "cascade": {
+      "src": "/assets/pokered/badges/cascade.png",
+      "width": 16,
+      "height": 16,
+      "sourcePaths": [
+        "gfx/trainer_card/badges.png"
+      ],
+      "conversion": "Original 16×16 grayscale badge at source rows 48–63"
+    },
+    "thunder": {
+      "src": "/assets/pokered/badges/thunder.png",
+      "width": 16,
+      "height": 16,
+      "sourcePaths": [
+        "gfx/trainer_card/badges.png"
+      ],
+      "conversion": "Original 16×16 grayscale badge at source rows 80–95"
+    },
+    "rainbow": {
+      "src": "/assets/pokered/badges/rainbow.png",
+      "width": 16,
+      "height": 16,
+      "sourcePaths": [
+        "gfx/trainer_card/badges.png"
+      ],
+      "conversion": "Original 16×16 grayscale badge at source rows 112–127"
+    },
+    "soul": {
+      "src": "/assets/pokered/badges/soul.png",
+      "width": 16,
+      "height": 16,
+      "sourcePaths": [
+        "gfx/trainer_card/badges.png"
+      ],
+      "conversion": "Original 16×16 grayscale badge at source rows 144–159"
+    },
+    "marsh": {
+      "src": "/assets/pokered/badges/marsh.png",
+      "width": 16,
+      "height": 16,
+      "sourcePaths": [
+        "gfx/trainer_card/badges.png"
+      ],
+      "conversion": "Original 16×16 grayscale badge at source rows 176–191"
+    },
+    "volcano": {
+      "src": "/assets/pokered/badges/volcano.png",
+      "width": 16,
+      "height": 16,
+      "sourcePaths": [
+        "gfx/trainer_card/badges.png"
+      ],
+      "conversion": "Original 16×16 grayscale badge at source rows 208–223"
+    },
+    "earth": {
+      "src": "/assets/pokered/badges/earth.png",
+      "width": 16,
+      "height": 16,
+      "sourcePaths": [
+        "gfx/trainer_card/badges.png"
+      ],
+      "conversion": "Original 16×16 grayscale badge at source rows 240–255"
+    }
+  },
+  "textFrame": {
+    "src": "/assets/pokered/text-frame.png",
+    "width": 24,
+    "height": 24,
+    "sourcePaths": [
+      "gfx/font/font_extra.png",
+      "home/text.asm",
+      "constants/charmap.asm"
+    ],
+    "conversion": "Original text-box glyphs assembled as a 24×24 nine-slice with transparent paper"
+  },
+  "pokemon": {
+    "63": {
+      "src": "/assets/pokered/pokemon/063.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/abra.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "142": {
+      "src": "/assets/pokered/pokemon/142.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/aerodactyl.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "65": {
+      "src": "/assets/pokered/pokemon/065.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/alakazam.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "24": {
+      "src": "/assets/pokered/pokemon/024.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/arbok.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "59": {
+      "src": "/assets/pokered/pokemon/059.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/arcanine.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "144": {
+      "src": "/assets/pokered/pokemon/144.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/articuno.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "15": {
+      "src": "/assets/pokered/pokemon/015.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/beedrill.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "69": {
+      "src": "/assets/pokered/pokemon/069.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/bellsprout.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "9": {
+      "src": "/assets/pokered/pokemon/009.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/blastoise.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "1": {
+      "src": "/assets/pokered/pokemon/001.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/bulbasaur.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "12": {
+      "src": "/assets/pokered/pokemon/012.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/butterfree.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "10": {
+      "src": "/assets/pokered/pokemon/010.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/caterpie.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "113": {
+      "src": "/assets/pokered/pokemon/113.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/chansey.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "6": {
+      "src": "/assets/pokered/pokemon/006.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/charizard.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "4": {
+      "src": "/assets/pokered/pokemon/004.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/charmander.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "5": {
+      "src": "/assets/pokered/pokemon/005.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/charmeleon.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "36": {
+      "src": "/assets/pokered/pokemon/036.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/clefable.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "35": {
+      "src": "/assets/pokered/pokemon/035.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/clefairy.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "91": {
+      "src": "/assets/pokered/pokemon/091.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/cloyster.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "104": {
+      "src": "/assets/pokered/pokemon/104.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/cubone.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "87": {
+      "src": "/assets/pokered/pokemon/087.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/dewgong.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "50": {
+      "src": "/assets/pokered/pokemon/050.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/diglett.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "132": {
+      "src": "/assets/pokered/pokemon/132.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/ditto.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "85": {
+      "src": "/assets/pokered/pokemon/085.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/dodrio.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "84": {
+      "src": "/assets/pokered/pokemon/084.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/doduo.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "148": {
+      "src": "/assets/pokered/pokemon/148.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/dragonair.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "149": {
+      "src": "/assets/pokered/pokemon/149.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/dragonite.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "147": {
+      "src": "/assets/pokered/pokemon/147.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/dratini.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "96": {
+      "src": "/assets/pokered/pokemon/096.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/drowzee.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "51": {
+      "src": "/assets/pokered/pokemon/051.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/dugtrio.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "133": {
+      "src": "/assets/pokered/pokemon/133.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/eevee.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "23": {
+      "src": "/assets/pokered/pokemon/023.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/ekans.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "125": {
+      "src": "/assets/pokered/pokemon/125.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/electabuzz.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "101": {
+      "src": "/assets/pokered/pokemon/101.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/electrode.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "102": {
+      "src": "/assets/pokered/pokemon/102.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/exeggcute.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "103": {
+      "src": "/assets/pokered/pokemon/103.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/exeggutor.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "83": {
+      "src": "/assets/pokered/pokemon/083.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/farfetchd.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "22": {
+      "src": "/assets/pokered/pokemon/022.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/fearow.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "136": {
+      "src": "/assets/pokered/pokemon/136.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/flareon.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "92": {
+      "src": "/assets/pokered/pokemon/092.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/gastly.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "94": {
+      "src": "/assets/pokered/pokemon/094.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/gengar.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "74": {
+      "src": "/assets/pokered/pokemon/074.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/geodude.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "44": {
+      "src": "/assets/pokered/pokemon/044.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/gloom.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "42": {
+      "src": "/assets/pokered/pokemon/042.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/golbat.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "118": {
+      "src": "/assets/pokered/pokemon/118.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/goldeen.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "55": {
+      "src": "/assets/pokered/pokemon/055.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/golduck.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "76": {
+      "src": "/assets/pokered/pokemon/076.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/golem.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "75": {
+      "src": "/assets/pokered/pokemon/075.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/graveler.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "88": {
+      "src": "/assets/pokered/pokemon/088.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/grimer.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "58": {
+      "src": "/assets/pokered/pokemon/058.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/growlithe.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "130": {
+      "src": "/assets/pokered/pokemon/130.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/gyarados.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "93": {
+      "src": "/assets/pokered/pokemon/093.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/haunter.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "107": {
+      "src": "/assets/pokered/pokemon/107.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/hitmonchan.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "106": {
+      "src": "/assets/pokered/pokemon/106.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/hitmonlee.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "116": {
+      "src": "/assets/pokered/pokemon/116.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/horsea.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "97": {
+      "src": "/assets/pokered/pokemon/097.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/hypno.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "2": {
+      "src": "/assets/pokered/pokemon/002.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/ivysaur.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "39": {
+      "src": "/assets/pokered/pokemon/039.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/jigglypuff.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "135": {
+      "src": "/assets/pokered/pokemon/135.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/jolteon.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "124": {
+      "src": "/assets/pokered/pokemon/124.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/jynx.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "140": {
+      "src": "/assets/pokered/pokemon/140.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/kabuto.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "141": {
+      "src": "/assets/pokered/pokemon/141.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/kabutops.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "64": {
+      "src": "/assets/pokered/pokemon/064.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/kadabra.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "14": {
+      "src": "/assets/pokered/pokemon/014.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/kakuna.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "115": {
+      "src": "/assets/pokered/pokemon/115.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/kangaskhan.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "99": {
+      "src": "/assets/pokered/pokemon/099.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/kingler.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "109": {
+      "src": "/assets/pokered/pokemon/109.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/koffing.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "98": {
+      "src": "/assets/pokered/pokemon/098.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/krabby.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "131": {
+      "src": "/assets/pokered/pokemon/131.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/lapras.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "108": {
+      "src": "/assets/pokered/pokemon/108.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/lickitung.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "68": {
+      "src": "/assets/pokered/pokemon/068.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/machamp.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "67": {
+      "src": "/assets/pokered/pokemon/067.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/machoke.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "66": {
+      "src": "/assets/pokered/pokemon/066.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/machop.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "129": {
+      "src": "/assets/pokered/pokemon/129.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/magikarp.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "126": {
+      "src": "/assets/pokered/pokemon/126.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/magmar.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "81": {
+      "src": "/assets/pokered/pokemon/081.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/magnemite.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "82": {
+      "src": "/assets/pokered/pokemon/082.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/magneton.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "56": {
+      "src": "/assets/pokered/pokemon/056.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/mankey.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "105": {
+      "src": "/assets/pokered/pokemon/105.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/marowak.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "52": {
+      "src": "/assets/pokered/pokemon/052.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/meowth.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "11": {
+      "src": "/assets/pokered/pokemon/011.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/metapod.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "151": {
+      "src": "/assets/pokered/pokemon/151.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/mew.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "150": {
+      "src": "/assets/pokered/pokemon/150.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/mewtwo.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "146": {
+      "src": "/assets/pokered/pokemon/146.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/moltres.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "122": {
+      "src": "/assets/pokered/pokemon/122.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/mr.mime.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "89": {
+      "src": "/assets/pokered/pokemon/089.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/muk.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "34": {
+      "src": "/assets/pokered/pokemon/034.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/nidoking.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "31": {
+      "src": "/assets/pokered/pokemon/031.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/nidoqueen.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "29": {
+      "src": "/assets/pokered/pokemon/029.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/nidoranf.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "32": {
+      "src": "/assets/pokered/pokemon/032.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/nidoranm.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "30": {
+      "src": "/assets/pokered/pokemon/030.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/nidorina.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "33": {
+      "src": "/assets/pokered/pokemon/033.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/nidorino.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "38": {
+      "src": "/assets/pokered/pokemon/038.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/ninetales.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "43": {
+      "src": "/assets/pokered/pokemon/043.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/oddish.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "138": {
+      "src": "/assets/pokered/pokemon/138.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/omanyte.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "139": {
+      "src": "/assets/pokered/pokemon/139.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/omastar.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "95": {
+      "src": "/assets/pokered/pokemon/095.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/onix.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "46": {
+      "src": "/assets/pokered/pokemon/046.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/paras.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "47": {
+      "src": "/assets/pokered/pokemon/047.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/parasect.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "53": {
+      "src": "/assets/pokered/pokemon/053.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/persian.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "18": {
+      "src": "/assets/pokered/pokemon/018.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/pidgeot.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "17": {
+      "src": "/assets/pokered/pokemon/017.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/pidgeotto.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "16": {
+      "src": "/assets/pokered/pokemon/016.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/pidgey.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "25": {
+      "src": "/assets/pokered/pokemon/025.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/pikachu.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "127": {
+      "src": "/assets/pokered/pokemon/127.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/pinsir.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "60": {
+      "src": "/assets/pokered/pokemon/060.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/poliwag.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "61": {
+      "src": "/assets/pokered/pokemon/061.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/poliwhirl.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "62": {
+      "src": "/assets/pokered/pokemon/062.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/poliwrath.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "77": {
+      "src": "/assets/pokered/pokemon/077.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/ponyta.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "137": {
+      "src": "/assets/pokered/pokemon/137.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/porygon.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "57": {
+      "src": "/assets/pokered/pokemon/057.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/primeape.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "54": {
+      "src": "/assets/pokered/pokemon/054.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/psyduck.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "26": {
+      "src": "/assets/pokered/pokemon/026.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/raichu.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "78": {
+      "src": "/assets/pokered/pokemon/078.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/rapidash.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "20": {
+      "src": "/assets/pokered/pokemon/020.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/raticate.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "19": {
+      "src": "/assets/pokered/pokemon/019.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/rattata.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "112": {
+      "src": "/assets/pokered/pokemon/112.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/rhydon.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "111": {
+      "src": "/assets/pokered/pokemon/111.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/rhyhorn.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "27": {
+      "src": "/assets/pokered/pokemon/027.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/sandshrew.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "28": {
+      "src": "/assets/pokered/pokemon/028.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/sandslash.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "123": {
+      "src": "/assets/pokered/pokemon/123.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/scyther.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "117": {
+      "src": "/assets/pokered/pokemon/117.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/seadra.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "119": {
+      "src": "/assets/pokered/pokemon/119.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/seaking.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "86": {
+      "src": "/assets/pokered/pokemon/086.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/seel.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "90": {
+      "src": "/assets/pokered/pokemon/090.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/shellder.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "80": {
+      "src": "/assets/pokered/pokemon/080.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/slowbro.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "79": {
+      "src": "/assets/pokered/pokemon/079.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/slowpoke.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "143": {
+      "src": "/assets/pokered/pokemon/143.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/snorlax.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "21": {
+      "src": "/assets/pokered/pokemon/021.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/spearow.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "7": {
+      "src": "/assets/pokered/pokemon/007.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/squirtle.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "121": {
+      "src": "/assets/pokered/pokemon/121.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/starmie.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "120": {
+      "src": "/assets/pokered/pokemon/120.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/staryu.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "114": {
+      "src": "/assets/pokered/pokemon/114.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/tangela.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "128": {
+      "src": "/assets/pokered/pokemon/128.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/tauros.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "72": {
+      "src": "/assets/pokered/pokemon/072.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/tentacool.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "73": {
+      "src": "/assets/pokered/pokemon/073.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/tentacruel.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "134": {
+      "src": "/assets/pokered/pokemon/134.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/vaporeon.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "49": {
+      "src": "/assets/pokered/pokemon/049.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/venomoth.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "48": {
+      "src": "/assets/pokered/pokemon/048.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/venonat.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "3": {
+      "src": "/assets/pokered/pokemon/003.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/venusaur.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "71": {
+      "src": "/assets/pokered/pokemon/071.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/victreebel.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "45": {
+      "src": "/assets/pokered/pokemon/045.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/vileplume.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "100": {
+      "src": "/assets/pokered/pokemon/100.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/voltorb.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "37": {
+      "src": "/assets/pokered/pokemon/037.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/vulpix.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "8": {
+      "src": "/assets/pokered/pokemon/008.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/wartortle.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "13": {
+      "src": "/assets/pokered/pokemon/013.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/weedle.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "70": {
+      "src": "/assets/pokered/pokemon/070.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/weepinbell.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "110": {
+      "src": "/assets/pokered/pokemon/110.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/weezing.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "40": {
+      "src": "/assets/pokered/pokemon/040.png",
+      "width": 48,
+      "height": 48,
+      "sourcePaths": [
+        "gfx/pokemon/front/wigglytuff.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "145": {
+      "src": "/assets/pokered/pokemon/145.png",
+      "width": 56,
+      "height": 56,
+      "sourcePaths": [
+        "gfx/pokemon/front/zapdos.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    },
+    "41": {
+      "src": "/assets/pokered/pokemon/041.png",
+      "width": 40,
+      "height": 40,
+      "sourcePaths": [
+        "gfx/pokemon/front/zubat.png"
+      ],
+      "conversion": "Unmodified grayscale battle PNG"
+    }
+  },
+  "townMap": {
+    "src": "/assets/pokered/town-map.png",
+    "width": 160,
+    "height": 144,
+    "sourcePaths": [
+      "gfx/town_map/town_map.png",
+      "gfx/town_map/town_map.rle",
+      "data/sgb/sgb_palettes.asm"
+    ],
+    "conversion": "Original 8×8 tiles composed via RLE and rendered with the Super Game Boy town-map palette"
+  },
+  "townMapThemes": {
+    "red": {
+      "src": "/assets/pokered/town-map-red.png",
+      "width": 160,
+      "height": 144,
+      "sourcePaths": [
+        "gfx/town_map/town_map.png",
+        "gfx/town_map/town_map.rle",
+        "data/sgb/sgb_palettes.asm"
+      ],
+      "conversion": "Original Town Map tile indices with the atlas Red theme palette"
+    },
+    "blue": {
+      "src": "/assets/pokered/town-map-blue.png",
+      "width": 160,
+      "height": 144,
+      "sourcePaths": [
+        "gfx/town_map/town_map.png",
+        "gfx/town_map/town_map.rle",
+        "data/sgb/sgb_palettes.asm"
+      ],
+      "conversion": "Original Town Map tile indices with the atlas Blue theme palette"
+    }
+  },
+  "redOverworld": {
+    "src": "/assets/pokered/red-overworld.png",
+    "width": 16,
+    "height": 16,
+    "sourcePaths": [
+      "gfx/sprites/red.png"
+    ],
+    "conversion": "First 16×16 frame; OBJ color index 0 made transparent"
+  },
+  "nestIcon": {
+    "src": "/assets/pokered/nest-icon.png",
+    "width": 8,
+    "height": 8,
+    "sourcePaths": [
+      "gfx/town_map/mon_nest_icon.png"
+    ],
+    "conversion": "Original 8×8 tile; OBJ color index 0 made transparent"
+  },
+  "caughtBall": {
+    "src": "/assets/pokered/caught-ball.png",
+    "width": 8,
+    "height": 8,
+    "sourcePaths": [
+      "gfx/battle/balls.png"
+    ],
+    "conversion": "First 8×8 battle HUD Poké Ball tile; OBJ color index 0 made transparent"
+  },
+  "townMapPoints": {
+    "pallet-town": [
+      36,
+      100
+    ],
+    "viridian-city": [
+      36,
+      76
+    ],
+    "pewter-city": [
+      36,
+      36
+    ],
+    "cerulean-city": [
+      100,
+      28
+    ],
+    "lavender-town": [
+      132,
+      52
+    ],
+    "vermilion-city": [
+      100,
+      84
+    ],
+    "celadon-city": [
+      76,
+      52
+    ],
+    "fuchsia-city": [
+      84,
+      116
+    ],
+    "cinnabar-island": [
+      36,
+      132
+    ],
+    "indigo-plateau": [
+      20,
+      28
+    ],
+    "saffron-city": [
+      100,
+      52
+    ],
+    "route-1": [
+      36,
+      92
+    ],
+    "route-2": [
+      36,
+      60
+    ],
+    "route-3": [
+      52,
+      36
+    ],
+    "route-4": [
+      84,
+      28
+    ],
+    "route-5": [
+      100,
+      36
+    ],
+    "route-6": [
+      100,
+      76
+    ],
+    "route-7": [
+      84,
+      52
+    ],
+    "route-8": [
+      124,
+      52
+    ],
+    "route-9": [
+      124,
+      28
+    ],
+    "route-10": [
+      132,
+      44
+    ],
+    "route-11": [
+      116,
+      84
+    ],
+    "route-12": [
+      132,
+      84
+    ],
+    "route-13": [
+      124,
+      100
+    ],
+    "route-14": [
+      108,
+      108
+    ],
+    "route-15": [
+      100,
+      116
+    ],
+    "route-16": [
+      60,
+      52
+    ],
+    "route-17": [
+      52,
+      76
+    ],
+    "route-18": [
+      68,
+      116
+    ],
+    "route-19": [
+      68,
+      132
+    ],
+    "route-20": [
+      52,
+      132
+    ],
+    "route-21": [
+      36,
+      116
+    ],
+    "route-22": [
+      20,
+      76
+    ],
+    "route-23": [
+      20,
+      60
+    ],
+    "route-24": [
+      100,
+      20
+    ],
+    "route-25": [
+      108,
+      12
+    ],
+    "viridian-forest": [
+      36,
+      44
+    ],
+    "mt-moon": [
+      68,
+      28
+    ],
+    "rock-tunnel": [
+      132,
+      36
+    ],
+    "power-plant": [
+      140,
+      44
+    ],
+    "sea-cottage": [
+      116,
+      12
+    ],
+    "ss-anne": [
+      92,
+      92
+    ],
+    "victory-road": [
+      20,
+      44
+    ],
+    "pokemon-league": [
+      20,
+      28
+    ],
+    "underground-path": [
+      100,
+      52
+    ],
+    "pokemon-tower": [
+      140,
+      52
+    ],
+    "safari-zone": [
+      84,
+      108
+    ],
+    "seafoam-islands": [
+      60,
+      132
+    ],
+    "pokemon-mansion": [
+      36,
+      132
+    ],
+    "digletts-cave": [
+      44,
+      44
+    ],
+    "rocket-hideout": [
+      76,
+      52
+    ],
+    "silph-co": [
+      100,
+      52
+    ],
+    "cerulean-cave": [
+      92,
+      20
+    ]
+  },
+  "townMapPointSource": "data/maps/town_map_entries.asm"
+}
