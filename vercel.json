@@ -3,7 +3,7 @@
     { "source": "/", "destination": "/pokemon-project", "permanent": false }
   ],
   "rewrites": [
-    { "source": "/pokemon-project", "destination": "/index.html" },
+    { "source": "/pokemon-project", "destination": "/" },
     { "source": "/pokemon-project/:path*", "destination": "/:path*" }
   ]
 }
