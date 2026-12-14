@@ -2,12 +2,13 @@ import Image from 'next/image';
 import { VisitedMarker } from './visited-marker';
 import { illustratedMap } from '../data/illustrated-map';
 import { locationsById, type KantoLocation } from '../data/kanto';
+import { withBasePath } from '../lib/base-path';
 
 export function IllustratedMap({ selected, visited, select }: { selected: KantoLocation; visited: readonly string[]; select: (id: string) => void }) {
   const { src, width, height, points } = illustratedMap;
   return <figure className="illustrated-map">
     <div className="illustration-canvas">
-      <Image src={src} width={width} height={height} unoptimized
+      <Image src={withBasePath(src)} width={width} height={height} unoptimized
         alt="Illustrated aerial map of Kanto with northern mountains, towns linked by paths, and islands off the southern coast"/>
       {Object.entries(points).map(([id, [x, y]]) => {
         const location = locationsById.get(id);

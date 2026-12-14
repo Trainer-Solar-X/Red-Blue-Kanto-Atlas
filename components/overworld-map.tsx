@@ -5,6 +5,7 @@ import { useLayoutEffect, useRef, useState } from 'react';
 import { locationsById, type KantoLocation } from '../data/kanto';
 import { VisitedMarker } from './visited-marker';
 import { Icon } from './icons';
+import { withBasePath } from '../lib/base-path';
 
 // Read from the supplied composite, in a 3200 × 3200 reference grid.
 const points: Readonly<Record<string, readonly [number, number] | undefined>> = {
@@ -58,7 +59,7 @@ export function OverworldMap({ selected, visited }: { selected: KantoLocation; v
     </div>
     <div className="overworld-viewport" ref={viewport} tabIndex={0} role="region" aria-label="Scrollable overworld map">
       <div className="overworld-image" style={{ width: `calc(min(100cqw, 100cqh) * ${zoom})` }}>
-        <Image src="/assets/maps/kanto-overworld.png" alt="Grayscale composite of the Kanto overworld and separate building, cave, and dungeon interiors"
+        <Image src={withBasePath("/assets/maps/kanto-overworld.png")} alt="Grayscale composite of the Kanto overworld and separate building, cave, and dungeon interiors"
           width={7200} height={7200} unoptimized/>
         {visited.map(id => {
           const coordinates = points[id];

@@ -2,7 +2,7 @@
 
 @font-face {
   font-family: "PKMN RBYGSC";
-  src: url('/fonts/pkmn-rbygsc.ttf') format('truetype');
+  src: url('/pokemon-project/fonts/pkmn-rbygsc.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -86,7 +86,7 @@ svg { flex: none; }
 .brand-wordmark {
   width: 102px;
   height: 40px;
-  background: url('/assets/pokered/title-reference.webp') -5px -2px / 112px auto no-repeat;
+  background: url('/pokemon-project/assets/pokered/title-reference.webp') -5px -2px / 112px auto no-repeat;
   background-color: var(--version-light);
   background-blend-mode: luminosity;
   border-radius: 3px;
@@ -449,7 +449,7 @@ dd { margin: 0; font-weight: 700; }
 /* The original text box uses a fixed corner tile and stretches only the edges. */
 .panel, .modal, .gym-card, .landmark-list li {
   border: 16px solid var(--version);
-  border-image: url('/assets/pokered/text-frame.png') 8;
+  border-image: url('/pokemon-project/assets/pokered/text-frame.png') 8;
 }
 
 .map-panel { border: 1px solid var(--line); border-image: none; }
@@ -458,16 +458,16 @@ dd { margin: 0; font-weight: 700; }
   --frame-band: calc(var(--frame-side) / 2);
   --frame-edge: #693643;
   --frame-surface: #b77a85;
-  --frame-header: url('/assets/maps/red-frame-header.png');
-  --frame-footer: url('/assets/maps/red-frame-footer.png');
-  --frame-nameplate: url('/assets/maps/red-frame-nameplate.png');
-  --frame-left-top: url('/assets/maps/red-frame-left-top.png');
-  --frame-left-bottom: url('/assets/maps/red-frame-left-bottom.png');
-  --frame-left-middle: url('/assets/maps/red-frame-left-middle.png');
-  --frame-right-top: url('/assets/maps/red-frame-right-top.png');
-  --frame-right-bottom: url('/assets/maps/red-frame-right-bottom.png');
-  --frame-right-middle: url('/assets/maps/red-frame-right-middle.png');
-  --frame-rail: url('/assets/maps/red-frame-rail.png');
+  --frame-header: url('/pokemon-project/assets/maps/red-frame-header.png');
+  --frame-footer: url('/pokemon-project/assets/maps/red-frame-footer.png');
+  --frame-nameplate: url('/pokemon-project/assets/maps/red-frame-nameplate.png');
+  --frame-left-top: url('/pokemon-project/assets/maps/red-frame-left-top.png');
+  --frame-left-bottom: url('/pokemon-project/assets/maps/red-frame-left-bottom.png');
+  --frame-left-middle: url('/pokemon-project/assets/maps/red-frame-left-middle.png');
+  --frame-right-top: url('/pokemon-project/assets/maps/red-frame-right-top.png');
+  --frame-right-bottom: url('/pokemon-project/assets/maps/red-frame-right-bottom.png');
+  --frame-right-middle: url('/pokemon-project/assets/maps/red-frame-right-middle.png');
+  --frame-rail: url('/pokemon-project/assets/maps/red-frame-rail.png');
   display: grid;
   background: var(--frame-surface);
   grid-template-columns: var(--frame-side) minmax(0, 1fr) var(--frame-side);
@@ -476,16 +476,16 @@ dd { margin: 0; font-weight: 700; }
 .theme-blue .blue-map-frame {
   --frame-edge: #314f6f;
   --frame-surface: #6894b8;
-  --frame-header: url('/assets/maps/blue-frame-header.png');
-  --frame-footer: url('/assets/maps/blue-frame-footer.png');
-  --frame-nameplate: url('/assets/maps/blue-frame-nameplate.png');
-  --frame-left-top: url('/assets/maps/blue-frame-left-top.png');
-  --frame-left-bottom: url('/assets/maps/blue-frame-left-bottom.png');
-  --frame-left-middle: url('/assets/maps/blue-frame-left-middle.png');
-  --frame-right-top: url('/assets/maps/blue-frame-right-top.png');
-  --frame-right-bottom: url('/assets/maps/blue-frame-right-bottom.png');
-  --frame-right-middle: url('/assets/maps/blue-frame-right-middle.png');
-  --frame-rail: url('/assets/maps/blue-frame-rail.png');
+  --frame-header: url('/pokemon-project/assets/maps/blue-frame-header.png');
+  --frame-footer: url('/pokemon-project/assets/maps/blue-frame-footer.png');
+  --frame-nameplate: url('/pokemon-project/assets/maps/blue-frame-nameplate.png');
+  --frame-left-top: url('/pokemon-project/assets/maps/blue-frame-left-top.png');
+  --frame-left-bottom: url('/pokemon-project/assets/maps/blue-frame-left-bottom.png');
+  --frame-left-middle: url('/pokemon-project/assets/maps/blue-frame-left-middle.png');
+  --frame-right-top: url('/pokemon-project/assets/maps/blue-frame-right-top.png');
+  --frame-right-bottom: url('/pokemon-project/assets/maps/blue-frame-right-bottom.png');
+  --frame-right-middle: url('/pokemon-project/assets/maps/blue-frame-right-middle.png');
+  --frame-rail: url('/pokemon-project/assets/maps/blue-frame-rail.png');
 }
 .blue-map-frame::before, .blue-map-frame::after {
   content: "";
